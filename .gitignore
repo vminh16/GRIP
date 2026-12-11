@@ -1,0 +1,7 @@
+docs/
+runs/
+cache/
+data
+env/
+.env
+__pycache__/
